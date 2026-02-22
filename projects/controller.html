@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Controller — Ana Camba Gomes</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../project.css">
+</head>
+<body>
+
+<nav>
+  <a class="nav-name" href="../index.html">Ana Camba Gomes</a>
+  <ul class="nav-links">
+    <li><a href="../projects.html" class="active">Projects</a></li>
+    <li><a href="../about.html">About me</a></li>
+    <li><a href="../about.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="project-page">
+
+  <div class="project-page-header">
+    <p class="breadcrumb"><a href="../projects.html">projects</a> / Game Controller</p>
+    <h1>Game Controller</h1>
+    <p class="tagline">Hand-assembled and validated a fully functional USB game controller, integrating analog joystick inputs and digital buttons.</p>
+  </div>
+
+  <div class="tags">
+    <span class="tag">ESP32</span>
+    <span class="tag">USB HID</span>
+    <span class="tag">Firmware</span>
+    <span class="tag">Oscilloscope</span>
+  </div>
+
+  <div class="project-banner card-ctrl"><img src="../controller.jpg" alt=""></div>
+
+  <div class="project-body">
+    <h2>Overview</h2>
+    <p>A fully hand-assembled USB HID game controller built around an ESP32. The device exposes analog joystick axes and digital button inputs to a host computer as a standard game controller, with no special drivers required.</p>
+
+    <h2>Highlights</h2>
+    <ul class="highlights">
+      <li>Soldered and assembled joystick and button input circuits</li>
+      <li>Configured ESP32 firmware for correct button mapping</li>
+      <li>Validated signals using oscilloscope and multimeter</li>
+    </ul>
+
+    <h2>Validation</h2>
+    <p>Signal integrity was verified at each stage using an oscilloscope — from raw ADC reads on the joystick potentiometers to the final USB HID reports transmitted to the host. Button debouncing was implemented in firmware and validated against measured bounce waveforms.</p>
+    
+    <h2>Behind the Scenes</h2>
+    <video controls  width="600" height="400" src="../solding_bts.MOV"></video>
+  
+  </div>
+
+</div>
+
+<footer>
+  <p>Ana Camba Gomes &nbsp;·&nbsp; MIT EECS &nbsp;·&nbsp; Maracaibo, Venezuela</p>
+  <p style="margin-top: 0.5rem;">
+    <a href="mailto:ana@mit.edu">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>

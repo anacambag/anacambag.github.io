@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ana Camba Gomes</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  /* ── HERO ── */
+  .hero {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 5rem 2rem 4rem;
+    text-align: center;
+  }
+
+  .hero-photo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: #f0f0f0;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.8rem;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .hero-photo img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.5rem, 3.5vw, 2rem);
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.01em;
+  }
+
+  .hero-sub {
+    font-size: 0.9rem;
+    color: #888;
+    font-style: italic;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero-tagline {
+    font-size: 0.88rem;
+    color: #555;
+    max-width: 500px;
+    margin: 0 auto 1.8rem;
+    line-height: 1.75;
+  }
+
+  .hero-tagline strong { font-weight: 500; color: #333; }
+
+  .hero-icons {
+    display: flex;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-name" href="index.html">Ana Camba Gomes</a>
+  <ul class="nav-links">
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="about.html">About me</a></li>
+    <li><a href="about.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-photo"><img src="Port image.jpg" alt=""></div>
+  <h1>hardware and software engineer</h1>
+  <p class="hero-sub">Designing systems that connect the physical and the human</p>
+  <p class="hero-tagline">
+    I design embedded and software systems that operate in the real world.<br>
+    Outside of engineering, I explore <strong>language learning</strong>, <strong>ice skating</strong>,
+    <strong> and photography.</strong>
+  </p>
+  <div class="hero-icons">
+    <a class="icon-btn" href="https://www.linkedin.com/in/ana-camba/" title="LinkedIn">in</a>
+  </div>
+</div>
+
+<!-- FEATURED WORK -->
+<div class="section">
+  <p class="section-title">Featured Work</p>
+  <div class="project-grid">
+
+    <a class="project-card" href="projects/mario.html">
+      <div class="card-img card-mario"><img src="mario_image.jpg" alt=""></div>
+      <div class="card-body">
+        <p class="card-name">FPGA-based<br>Super Mario Bros</p>
+        <p class="card-desc">Hardware 2D Mario Bros game fully synthesized on FPGA logic.</p>
+        <span class="card-link">view project</span>
+      </div>
+    </a>
+
+    <a class="project-card" href="projects/bike.html">
+      <div class="card-img card-bike"><img src="bike.PNG" alt=""></div>
+      <div class="card-body">
+        <p class="card-name">Cambridge Bike Monitor</p>
+        <p class="card-desc">Battery-powered, radar-based system deployed across Cambridge to monitor bicycle traffic.</p>
+        <span class="card-link">view project</span>
+      </div>
+    </a>
+
+    <a class="project-card" href="projects/env.html">
+      <div class="card-img card-env"><img src="sensor.png" alt=""></div>
+      <div class="card-body">
+        <p class="card-name">Embedded Environmental Sensing Platform</p>
+        <p class="card-desc">System capturing temperature, humidity, and light data for environmental data monitoring.</p>
+        <span class="card-link">view project</span>
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>Ana Camba Gomes &nbsp;·&nbsp; MIT EECS &nbsp;·&nbsp; Maracaibo, Venezuela</p>
+  <p style="margin-top: 0.5rem;">
+    <a href="mailto:ana@mit.edu">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>

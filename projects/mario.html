@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FPGA-based Super Mario Bros — Ana Camba Gomes</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../project.css">
+</head>
+<body>
+
+<nav>
+  <a class="nav-name" href="../index.html">Ana Camba Gomes</a>
+  <ul class="nav-links">
+    <li><a href="../projects.html" class="active">Projects</a></li>
+    <li><a href="../about.html">About me</a></li>
+    <li><a href="../about.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="project-page">
+
+  <div class="project-page-header">
+    <p class="breadcrumb"><a href="../projects.html">projects</a> / FPGA-based Super Mario Bros</p>
+    <h1>FPGA-based Super Mario Bros</h1>
+    <p class="tagline">Hardware 2D graphics engine with real-time HDMI output and sprite pipeline rendering.</p>
+  </div>
+
+  <div class="tags">
+    <span class="tag">SystemVerilog</span>
+    <span class="tag">Vivado</span>
+    <span class="tag">HDMI</span>
+    <span class="tag">BRAM</span>
+    <span class="tag">FPGA</span>
+  </div>
+
+  <div class="project-banner card-mario"><img src="../mario_image.jpg" alt=""></div>
+
+  <div class="project-body">
+    <h2>Overview</h2>
+    <p>A fully hardware-synthesized implementation of Super Mario Bros running on an FPGA. The entire game logic, graphics pipeline, and display output are implemented in SystemVerilog — no CPU, no software, pure hardware logic.</p>
+
+    <h2>Highlights</h2>
+    <ul class="highlights">
+      <li>Designed 11-stage pipelined sprite rendering architecture</li>
+      <li>Implemented 720p60 HDMI pipeline with TMDS encoding</li>
+      <li>Utilized ~16% FPGA BRAM for parallel sprite/palette memory</li>
+      <li>Integrated collision detection and frame-synchronous game logic</li>
+    </ul>
+
+    <h2>Technical Details</h2>
+    <p>The sprite pipeline processes multiple layers simultaneously, blending backgrounds, tiles, and sprites each frame. TMDS encoding drives a live HDMI signal at 720p60, with pixel data pulled from on-chip BRAM storing sprite sheets and palette maps.</p>
+    <p>Collision detection is fully synchronous with the rendering pipeline, ensuring the game state updates consistently frame-to-frame without drift.</p>
+
+    <a href="https://drive.google.com/file/d/1tU8b7kRobuMuMvQtJ9SrT9Q3u54wMTd2/view?usp=sharing" class="view-btn">Full Technical Paper (PDF) ↗</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Ana Camba Gomes &nbsp;·&nbsp; MIT EECS &nbsp;·&nbsp; Maracaibo, Venezuela</p>
+  <p style="margin-top: 0.5rem;">
+    <a href="mailto:ana@mit.edu">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>

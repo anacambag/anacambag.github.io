@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Ana Camba Gomes</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .page-hero {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 3.5rem 2rem 2rem;
+  }
+
+  .page-hero h1 {
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .about-photo {
+    width: 100%;
+    aspect-ratio: 3/4;
+    border-radius: 10px;
+    background: #f0f0f0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3.5rem;
+  }
+
+  .about-text p {
+    font-size: 0.88rem;
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 0.85rem;
+  }
+
+  @media (max-width: 600px) {
+    .about-grid { grid-template-columns: 1fr; }
+    .about-photo { aspect-ratio: 1; max-height: 200px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="nav-name" href="index.html">AnaCambaGomes</a>
+  <ul class="nav-links">
+    <li><a href="projects.html">projects</a></li>
+    <li><a href="about.html" class="active">About me</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="page-hero">
+  <h1>About Me</h1>
+</div>
+
+<div class="section" style="border-top: 1px solid #eee;">
+  <div class="about-grid">
+    <div class="about-photo">🧑‍🔬</div>
+    <div class="about-text">
+      <p>I'm <strong>Ana Camba Gomes</strong>, a Hardware and Software Engineer passionate about designing technology that connects people to the world around them.</p>
+      <p>I'm a first-generation Latina engineer from Maracaibo, Venezuela, currently studying Electrical Engineering and Computer Science at MIT.</p>
+      <p>My work lives at the intersection of embedded systems, computing, and human impact — from building FPGA graphics engines and sensing platforms to developing assistive technologies that expand accessibility.</p>
+      <p>Fluent in four languages — English, Spanish, Portuguese, and German — I'm deeply motivated by communication across cultures and communities. This perspective shapes how I approach engineering: technology should not only function, but resonate with the people it serves.</p>
+      <p>Beyond engineering, I'm passionate about language learning, photography, and storytelling — creative outlets that influence how I design systems: technical at the core, but always human in purpose.</p>
+    </div>
+  </div>
+</div>
+
+<footer id="contact">
+  <p>Ana Camba Gomes &nbsp;·&nbsp; MIT EECS &nbsp;·&nbsp; Maracaibo, Venezuela</p>
+  <p style="margin-top: 0.5rem;">
+    <a href="mailto:ana@mit.edu">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>

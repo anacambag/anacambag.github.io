@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Real-Time Vision Processing System — Ana Camba Gomes</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../project.css">
+</head>
+<body>
+
+<nav>
+  <a class="nav-name" href="../index.html">Ana Camba Gomes</a>
+  <ul class="nav-links">
+    <li><a href="../projects.html" class="active">Projects</a></li>
+    <li><a href="../about.html">About me</a></li>
+    <li><a href="../about.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="project-page">
+
+  <div class="project-page-header">
+    <p class="breadcrumb"><a href="../projects.html">projects</a> / Real-Time Vision Processing System</p>
+    <h1>Real-Time Vision Processing System</h1>
+    <p class="tagline">Hardware-accelerated real-time image analysis pipeline.</p>
+  </div>
+
+  <div class="tags">
+    <span class="tag">Computer Vision</span>
+    <span class="tag">FPGA</span>
+    <span class="tag">Real-Time</span>
+  </div>
+
+  <div class="project-banner card-vision"><img src="../vision.jpg" alt=""></div>
+
+  <div class="project-body">
+    <h2>Overview</h2>
+    <p>A real-time vision processing pipeline implemented in hardware, capable of analyzing image streams at high frame rates with minimal latency. Hardware acceleration enables processing that would be infeasible at the required speed on a general-purpose CPU.</p>
+
+    <h2>Architecture</h2>
+    <p>Image data flows through a pipelined hardware processing chain — each stage performs a specific transformation or detection pass, with results available within a fixed number of clock cycles. The design prioritizes throughput and deterministic latency for real-time applications.</p>
+    
+    <h2>Behind the Scenes</h2>
+    <video controls  width="600" height="400" src="../vision_bts.MOV"></video>
+  </div>
+
+</div>
+
+<footer>
+  <p>Ana Camba Gomes &nbsp;·&nbsp; MIT EECS &nbsp;·&nbsp; Maracaibo, Venezuela</p>
+  <p style="margin-top: 0.5rem;">
+    <a href="mailto:ana@mit.edu">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>

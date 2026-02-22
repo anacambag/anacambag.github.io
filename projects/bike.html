@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cambridge Bike Monitor — Ana Camba Gomes</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../project.css">
+</head>
+<body>
+
+<nav>
+  <a class="nav-name" href="../index.html">Ana Camba Gomes</a>
+  <ul class="nav-links">
+    <li><a href="../projects.html" class="active">Projects</a></li>
+    <li><a href="../about.html">About me</a></li>
+    <li><a href="../about.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="project-page">
+
+  <div class="project-page-header">
+    <p class="breadcrumb"><a href="../projects.html">projects</a> / Cambridge Bike Monitor</p>
+    <h1>Cambridge Bike Monitor</h1>
+    <p class="tagline">Battery-powered radar sensing system deployed across Cambridge to monitor directional bicycle traffic.</p>
+  </div>
+
+  <div class="tags">
+    <span class="tag">Embedded Systems</span>
+    <span class="tag">PCB Design</span>
+    <span class="tag">Wireless Telemetry</span>
+    <span class="tag">Deployment Systems</span>
+  </div>
+
+  <div class="project-banner card-bike"><img src="../bike.PNG" alt=""></div>
+
+  <div class="project-body">
+    <h2>Overview</h2>
+    <p>A network of battery-powered radar sensors deployed across Cambridge, MA to passively monitor bicycle traffic flow and directionality. Each node is a compact multi-board PCB stack transmitting telemetry wirelessly to a central dashboard.</p>
+
+    <h2>Highlights</h2>
+    <ul class="highlights">
+      <li>Built full-stack monitoring platform with live node mapping and telemetry dashboards</li>
+      <li>Developed ingestion APIs supporting real-time sensor uploads and device health monitoring</li>
+      <li>Implemented OTA firmware update infrastructure</li>
+      <li>Assembled multi-board PCB stacks and validated power/comms interfaces</li>
+      <li>Supported field deployment and installation readiness</li>
+    </ul>
+
+    <h2>System Architecture</h2>
+    <p>Each sensor node uses radar-based detection to count and classify bicycle passes by direction. Firmware on the embedded MCU aggregates readings and transmits via wireless uplink to a cloud ingestion API. A live map dashboard visualizes node status and historical traffic data.</p>
+    <p>OTA update support ensures deployed nodes can receive firmware patches without physical access — critical for a city-scale deployment.</p>
+
+    <a href="http://efpi-24.mit.edu/" class="view-btn">Monitoring Website ↗</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Ana Camba Gomes &nbsp;·&nbsp; MIT EECS &nbsp;·&nbsp; Maracaibo, Venezuela</p>
+  <p style="margin-top: 0.5rem;">
+    <a href="mailto:ana@mit.edu">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>

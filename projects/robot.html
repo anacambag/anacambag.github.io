@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Light-following Robot — Ana Camba Gomes</title>
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../project.css">
+</head>
+<body>
+
+<nav>
+  <a class="nav-name" href="../index.html">Ana Camba Gomes</a>
+  <ul class="nav-links">
+    <li><a href="../projects.html" class="active">Projects</a></li>
+    <li><a href="../about.html">About me</a></li>
+    <li><a href="../about.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="project-page">
+
+  <div class="project-page-header">
+    <p class="breadcrumb"><a href="../projects.html">projects</a> / Light-following Robot</p>
+    <h1>Light-following Robot</h1>
+    <p class="tagline">Autonomous robot that tracks and follows light sources using real-time sensor feedback and control algorithms.</p>
+  </div>
+
+  <div class="tags">
+    <span class="tag">Robotics</span>
+    <span class="tag">Control Systems</span>
+    <span class="tag">Embedded</span>
+  </div>
+
+  <div class="project-banner card-robot"><img src="../robot.jpg" alt=""></div>
+
+  <div class="project-body">
+    <h2>Overview</h2>
+    <p>An autonomous mobile robot that seeks and follows a light source in real time. Photoresistors measure differential light intensity across the robot's breadth, feeding a proportional control loop that steers the drivetrain toward the brightest point.</p>
+
+    <h2>Control System</h2>
+    <p>The control loop reads from multiple photoresistors, computes an error signal based on the left/right light differential, and drives the motors proportionally. Tuning the gain ensures smooth tracking without oscillation around the target.</p>
+  
+    <h2>Behind the Scenes</h2>
+    <video controls  width="600" height="400" src="../robot_bts.MOV"></video>
+  </div>
+
+</div>
+
+<footer>
+  <p>Ana Camba Gomes &nbsp;·&nbsp; MIT EECS &nbsp;·&nbsp; Maracaibo, Venezuela</p>
+  <p style="margin-top: 0.5rem;">
+    <a href="mailto:ana@mit.edu">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </p>
+</footer>
+
+</body>
+</html>

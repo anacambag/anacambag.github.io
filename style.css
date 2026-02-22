@@ -1,0 +1,207 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+h1{
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #fff;
+  color: #1a1a1a;
+  font-weight: 300;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+a { text-decoration: none; color: inherit; }
+
+/* ── NAV ── */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3rem;
+  height: 56px;
+}
+
+.nav-name {
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: #555;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: #1a1a1a; }
+.nav-links a.active { color: #1a1a1a; font-weight: 500; }
+
+/* ── SECTION ── */
+.section {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 3.5rem 2rem;
+  border-top: 1px solid #eee;
+}
+
+.section-title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 1.8rem;
+}
+
+/* ── PROJECT CARDS ── */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.project-card {
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.2s, transform 0.2s;
+  display: block;
+}
+
+.project-card:hover {
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+  transform: translateY(-2px);
+}
+
+.card-img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.4rem;
+  overflow: hidden;
+}
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card colour themes */
+.card-mario  { background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460); }
+.card-bike   { background: linear-gradient(135deg, #dff0fa, #b8ddf0); }
+.card-env    { background: linear-gradient(135deg, #e8f5e8, #c8e6c8); }
+.card-ctrl   { background: linear-gradient(135deg, #faf0e8, #f0ddd0); }
+.card-robot  { background: linear-gradient(135deg, #f2eeff, #ddd0f8); }
+.card-vision { background: linear-gradient(135deg, #fff0f0, #f8d8d8); }
+.card-can    { background: linear-gradient(135deg, #eef4ff, #d0dcf8); }
+.card-sms    { background: linear-gradient(135deg, #fffde8, #f5ecc8); }
+.card-space  { background: linear-gradient(135deg, #0a0a1e, #1a1a3a); }
+
+.card-body {
+  padding: 1rem 1.1rem 1.1rem;
+}
+
+.card-name {
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  line-height: 1.4;
+}
+
+.card-desc {
+  font-size: 0.78rem;
+  color: #777;
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
+}
+
+.card-link {
+  font-size: 0.74rem;
+  color: #444;
+  border: 1px solid #ddd;
+  padding: 0.28rem 0.7rem;
+  border-radius: 20px;
+  display: inline-block;
+  transition: background 0.15s;
+}
+
+.card-link:hover { background: #f5f5f5; }
+
+/* ── TAGS ── */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+.tag {
+  font-size: 0.7rem;
+  padding: 0.22rem 0.6rem;
+  background: #f3f3f3;
+  border-radius: 20px;
+  color: #555;
+}
+
+/* ── ICON BUTTON ── */
+.icon-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #f3f3f3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #444;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+
+.icon-btn:hover { background: #e4e4e4; }
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid #eee;
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+
+footer a { color: #888; margin: 0 0.6rem; }
+footer a:hover { color: #333; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 700px) {
+  nav { padding: 0 1.2rem; }
+  .section { padding: 2.5rem 1.2rem; }
+  .project-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 440px) {
+  .project-grid { grid-template-columns: 1fr; }
+  .nav-links { gap: 1rem; }
+  .nav-links a { font-size: 0.8rem; }
+}
